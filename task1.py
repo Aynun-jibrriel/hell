@@ -10,10 +10,10 @@ name = "jak"
 =======
 >>>>>>> 4610b49622d5a38275bd5b1bd71795f4cbf42e65
 
-name = "Kingstonking"
+name = "raja raja cholan"
 profile = "https://avatars.githubusercontent.com/u/207688352?v=4"
-description = "I am studying Gen AI fullstack developer"
-skills = [""]
+description = "the kong"
+skills = [" unlimited"]
 contact = [
     {"label": "Gmail", "link": "sivajanani07@gmail.com"},
     {"label": "LinkedIn", "no link": "https://linkedin.com"},
