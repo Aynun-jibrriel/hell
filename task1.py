@@ -6,7 +6,6 @@ name = "jak"
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
-name = "Tiger"
 
 =======
 name = "Saran"
