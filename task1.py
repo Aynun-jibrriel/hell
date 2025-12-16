@@ -22,7 +22,7 @@ profile = "https://avatars.githubusercontent.com/u/207688352?v=4"
 >>>>>>> a1392650f28e2ce285809caf0033768a28467151
 >>>>>>> 565651b6b708cb16a03fa651e4d9752ed6b4dd53
 description = "I am studying Gen AI fullstack developer"
-skills = ["python", "CSS", "JS", "TS", "React"]
+skills = ["python", "CSS", "JS", "TS"]
 contact = [
     {"label": "Gmail", "link": "sivajanani07@gmail.com"},
     {"label": "LinkedIn", "link": "https://linkedin.com"},
