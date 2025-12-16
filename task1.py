@@ -1,12 +1,10 @@
 import streamlit as st
 
-name = "Praveen"
-profile = "https://avatars.githubusercontent.com/u/144775786?v=4"
 
 name = "jasir ahamed"
 profile = "https://avatars.githubusercontent.com/u/207688352?v=4"
 description = "I am studying Gen AI fullstack developer"
-skills = ["python", "CSS", "JS", "TS", "React"]
+skills = ["python", "CSS", "JS", "TS"]
 contact = [
     {"label": "Gmail", "link": "praveen@gmail.com"},
     {"label": "LinkedIn", "link": "https://linkedin.com"},
