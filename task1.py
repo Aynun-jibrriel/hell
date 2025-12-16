@@ -1,6 +1,6 @@
 import streamlit as st
 
-name = "Saran"
+name = "jasir"
 profile = "https://avatars.githubusercontent.com/u/144775786?v=4"
 description = "I am studying Gen AI fullstack developer"
 skills = ["HTML", "CSS", "JS", "TS", "React"]
