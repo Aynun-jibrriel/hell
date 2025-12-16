@@ -1,6 +1,6 @@
 import streamlit as st
 
-name = "Janani"
+name = "Abisha"
 profile = "https://avatars.githubusercontent.com/u/144775786?v=4"
 contact = [
     {"label": "Gmail", "link": "sivajanani07@gmail.com"},
