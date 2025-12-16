@@ -1,7 +1,7 @@
 import streamlit as st
 
 
-name = "praveen Mass"
+name = "moses the demon slayer"
 profile = "https://avatars.githubusercontent.com/u/207688352?v=4"
 description = "I am studying Gen AI fullstack developer"
 skills = ["HTML", "CSS", "JS", "TS"]
