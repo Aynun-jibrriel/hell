@@ -1,42 +1,17 @@
 import streamlit as st
 
 
-
-name = "jasir Master Coder"
-profile = "https://avatars.githubusercontent.com/u/207688352?v=4"
-
-name = "Prjaseen"
-profile = "https://avatars.githubusercontent.com/u/144775786?v=4"
-
-name = "Saran"
-profile = "https://avatars.githubusercontent.com/u/144775786?v=4"
-
-name = "jasir"
-name = "jasir ahamed"
-
-profile = "https://avatars.githubusercontent.com/u/207688352?v=4"
-
-
-
-name = "Tiger"
-name = "Saran"
-
-profile = "https://avatars.githubusercontent.com/u/144775786?v=4"
-
-name = "jasir"
-
-name = "jasir ahamed"
-
-
-profile = "https://avatars.githubusercontent.com/u/207688352?v=4"
-
+name = "moses the demon slayer"
+profile = "https://avatars.githubusercontent.com/u/144410213?v=4"
 description = "I am studying Gen AI fullstack developer"
 skills = ["HTML", "CSS", "JS", "TS"]
 contact = [
-    {"label": "Gmail", "link": "praveen@gmail.com"},
+    {"label": "Gmail", "link": "tanjiroMoses@gmail.com"},
     {"label": "LinkedIn", "link": "https://linkedin.com"},
     {"label": "Github", "link": "https://github.com"},
 ]
+
+description = "I am studying Gen AI fullstack developer"
 education = "BSc Computer Science"
 
 
