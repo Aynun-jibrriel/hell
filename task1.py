@@ -1,16 +1,21 @@
 import streamlit as st
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 name = "Tiger"
 
 =======
 name = "Saran"
 >>>>>>> f752f6bc8a61c169ea49bc3c061e1810c9012ca8
 profile = "https://avatars.githubusercontent.com/u/144775786?v=4"
+=======
+name = "jasir"
+profile = "https://avatars.githubusercontent.com/u/207688352?v=4"
+>>>>>>> a1392650f28e2ce285809caf0033768a28467151
 description = "I am studying Gen AI fullstack developer"
 skills = ["HTML", "CSS", "JS", "TS", "React"]
 contact = [
-    {"label": "Gmail", "link": "praveen@gmail.com"},
+    {"label": "Gmail", "link": "jasir@gmail.com"},
     {"label": "LinkedIn", "link": "https://linkedin.com"},
     {"label": "Github", "link": "https://github.com"},
 ]
@@ -26,7 +31,7 @@ with col1:
     st.write("Description:", description)
     st.write("Education:", education)
 with col2:
-    st.image(profile, width=300)
+    st.image(profile, width=150)
 
 
 st.subheader("Skills")
