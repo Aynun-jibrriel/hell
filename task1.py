@@ -1,23 +1,22 @@
 import streamlit as st
 
 
-name = "Kingston"
+name = "Kingstonking"
 profile = "https://avatars.githubusercontent.com/u/207688352?v=4"
 description = "I am studying Gen AI fullstack developer"
-skills = ["HTML", "CSS", "JS", "TS"]
+skills = ["Demon Blood art = flying power and laser eyes"]
 contact = [
-    {"label": "Gmail", "link": "tanjiroMoses@gmail.com"},
+    {"label": "Gmail", "link": "sivajanani07@gmail.com"},
     {"label": "LinkedIn", "link": "https://linkedin.com"},
     {"label": "Github", "link": "https://github.com"},
 ]
 
-description = "I am studying Gen AI fullstack developer"
-education = "BSc Computer Science"
-
-st.title("information")
+st.write(skills)
+st.image(profile, width=500)
+st.title("Profile")
 
 st.subheader("Basic Info")
-col1, col2 ,col3 = st.columns(3)
+col1, col2 = st.columns(2)
 
 with col1:
     st.write("Name:", name)
@@ -26,14 +25,4 @@ with col1:
 with col2:
     st.image(profile, width=150)
 
-with col3:
-    st.title("about")
-    
-st.subheader("Skills")
 
-for skill in skills:
-    st.write(f"- {skill}")
-
-st.subheader("Contact")
-for c in contact:
-    st.markdown(f"- **{c['label']}**: [{c['link']}]({c['link']})")
