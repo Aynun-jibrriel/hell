@@ -1,7 +1,7 @@
 from sentence_transformers import SentenceTransformer
 import numpy as np
 
-
+a="hi"
 model = SentenceTransformer('all-MiniLM-L6-v2')
 
 def embedding(text):
@@ -12,5 +12,5 @@ def cosine(a,b):
     return np.dot(a,b) / (np.linalg.norm(a)*np.linalg.norm(b))
 
 variablename=embedding("hello")
-embed=embedding("world")
-print(cosine(variablename,embed))
+a=embedding("world")
+print(cosine(variablename,a))
