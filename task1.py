@@ -1,15 +1,15 @@
 import streamlit as st
 
-name = "Moses Upper rank Demon3"
+name = "fight"
 profile = "https://avatars.githubusercontent.com/u/207688352?v=4"
 description = "I am studying Gen AI fullstack developer"
-skills = ["Demon Blood"]
+skills = ["slayer"]
 contact = [
-    {"label": "Gmail", "link": "sivajanani07@gmail.com"},
+    {"label": "Gmail", "link": "aynun@gmail.com"},
     {"label": "LinkedIn", "link": "https://linkedin.com"},
     {"label": "Github", "link": "https://github.com"},
 ]
 
-name = "jasir"
+
 
 
