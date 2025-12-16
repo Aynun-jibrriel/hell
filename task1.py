@@ -6,8 +6,8 @@ profile = "https://avatars.githubusercontent.com/u/207688352?v=4"
 description = "the kong"
 skills = [" unlimited"]
 contact = [
-    {"label": "Gmail", "link": "sivjanani07@gmail.com"},
-    {"label": "LinkedIn", "noo link": "https://linkedin.com"},
+    {"label": "Gmail", "link": "stabifhjfhnbeno0@gmail.com"},
+    {"label": "LinkhfhjfedIn", "noo link": "https://linkedin.com"},
     {"label": "Github", "link": "https://github.com"},
 ]
 
