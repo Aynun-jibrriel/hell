@@ -1,7 +1,12 @@
 import streamlit as st
 
+<<<<<<< Updated upstream
 name = "jasir Master Coder"
 profile = "https://avatars.githubusercontent.com/u/207688352?v=4"
+=======
+name = "Prjaseen"
+profile = "https://avatars.githubusercontent.com/u/144775786?v=4"
+>>>>>>> Stashed changes
 description = "I am studying Gen AI fullstack developer"
 skills = ["python", "CSS", "JS", "TS", "React"]
 contact = [
@@ -10,6 +15,7 @@ contact = [
     {"label": "Github", "link": "https://github.com"},
 ]
 education ="BE "
+
 
 st.title("Profile")
 
