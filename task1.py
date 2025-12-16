@@ -3,18 +3,20 @@ import streamlit as st
 name = "jasir"
 profile = "https://avatars.githubusercontent.com/u/207688352?v=4"
 description = "I am studying Gen AI fullstack developer"
-skills = ["HTML", "CSS", "JS", "T", "React"]
+skills = ["HTML", "CSS", "JS", "TS", "React"]
 contact = [
-    {"label": "Gmail", "link": "jasir@gmail.com"},
+    {"label": "Gmail", "link": "sivajanani07@gmail.com"},
     {"label": "LinkedIn", "link": "https://linkedin.com"},
     {"label": "Github", "link": "https://github.com"},
 ]
-education ="BE "
 
-st.title("Profile")
+description = "I am studying Gen AI fullstack developer"
+education = "BSc Computer Science"
+
+st.title("information")
 
 st.subheader("Basic Info")
-col1, col2 = st.columns(2)
+col1, col2 ,col3 = st.columns(3)
 
 with col1:
     st.write("Name:", name)
@@ -23,8 +25,11 @@ with col1:
 with col2:
     st.image(profile, width=150)
 
-
+with col3:
+    st.title("about")
+    
 st.subheader("Skills")
+
 for skill in skills:
     st.write(f"- {skill}")
 
