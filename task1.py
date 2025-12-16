@@ -8,12 +8,13 @@ contact = [
     {"label": "Github", "link": "https://github.com"},
 ]
 
+description = "I am studying Gen AI fullstack developer"
 education = "BSc Computer Science"
 
-st.title("Profile")
+st.title("information")
 
 st.subheader("Basic Info")
-col1, col2 = st.columns(2)
+col1, col2 ,col3 = st.columns(3)
 
 with col1:
     st.write("Name:", name)
@@ -22,8 +23,11 @@ with col1:
 with col2:
     st.image(profile, width=150)
 
-
+with col3:
+    st.title("about")
+    
 st.subheader("Skills")
+
 for skill in skills:
     st.write(f"- {skill}")
 
