@@ -22,7 +22,7 @@ with col1:
     st.write("Description:", description)
     st.write("Education:", education)
 with col2:
-    st.image(profile, width=300)
+    st.image(profile, width=150)
 
 
 st.subheader("Skills")
