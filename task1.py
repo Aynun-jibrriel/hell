@@ -2,13 +2,15 @@ import streamlit as st
 name = "mustakem"
 profile = "https://avatars.githubusercontent.com/u/207688352?v=4"
 description = "I am studying Gen AI fullstack developer"
-skills = ["Demon Blood"]
+skills = ["Demon Blood art = flying power and laser eyes"]
 contact = [
     {"label": "Gmail", "link": "sivajanani07@gmail.com"},
     {"label": "LinkedIn", "no link": "https://linkedin.com"},
     {"label": "Github", "link": "https://github.com"},
 ]
 
+st.write(skills)
+st.image(profile, width=500)
 st.title("Profile")
 
 st.subheader("Basic Info")
@@ -19,6 +21,6 @@ with col1:
     st.write("Description:", description)
     st.write("Education:", education)
 with col2:
-    st.image(profile, width=150) 
+    st.image(profile, width=150)
 
 
