@@ -1,6 +1,6 @@
 import streamlit as st
 
-name = "Praveen"
+name = "Janani"
 profile = "https://avatars.githubusercontent.com/u/144775786?v=4"
 description = "I am studying Gen AI fullstack developer"
 skills = ["HTML", "CSS", "JS", "TS", "React"]
@@ -9,6 +9,7 @@ contact = [
     {"label": "LinkedIn", "link": "https://linkedin.com"},
     {"label": "Github", "link": "https://github.com"},
 ]
+
 education = "BSc Computer Science"
 
 st.title("Profile")
