@@ -9,7 +9,7 @@ contact = [
     {"label": "LinkedIn", "link": "https://linkedin.com"},
     {"label": "Github", "link": "https://github.com"},
 ]
-education = "BSc Computer Science"
+education ="BE "
 
 st.title("Profile")
 
