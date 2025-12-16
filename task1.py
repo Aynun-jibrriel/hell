@@ -6,33 +6,10 @@ name = "maha"
 description = "I am studying Gen AI fullstack developer"
 skills = [""]
 contact = [
-    {"label": "Gmail", "link": "sivjanani07@gmail.com"},
-    {"label": "LinkedIn", "noo link": "https://linkedin.com"},
+    {"label": "Gmail", "link": "stabifhjfhnbeno0@gmail.com"},
+    {"label": "LinkhfhjfedIn", "noo link": "https://linkedin.com"},
     {"label": "Github", "link": "https://github.com"},
 ]
-
-name = "Tiger"
-
-
-
-name = "Moses the demon slayer"
-profile = "https://avatars.githubusercontent.com/u/144410213?v=4"
-description = "I am studying Gen AI fullstack developer"
-skills = ["Water Breathing ","sun breathing","yorichi grand son"]
-contact = [
-    {"label": "Gmail", "link": "tanjiroMoses@gmail.com"},
-    {"label": "LinkedIn", "link": "https://linkedin.com"},
-    {"label": "Github", "link": "https://github.com"},
-]
-
-
-name = "Saran"
-profile = "https://avatars.githubusercontent.com/u/144775786?v=4"
-
-
-
-
-
 
 st.title("Profile")
 
