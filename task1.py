@@ -10,6 +10,7 @@ contact = [
     {"label": "Github", "link": "https://github.com"},
 ]
 
-name = "jasir"
+st.write(skills)
+st.image(profile, width=500)
 
 
