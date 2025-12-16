@@ -6,17 +6,35 @@ name = "maha"
 description = "I am studying Gen AI fullstack developer"
 skills = [""]
 contact = [
-    {"label": "Gmail", "link": "sivajanani07@gmail.com"},
-    {"label": "LinkedIn", "no link": "https://linkedin.com"},
+    {"label": "Gmail", "link": "sivjanani07@gmail.com"},
+    {"label": "LinkedIn", "noo link": "https://linkedin.com"},
     {"label": "Github", "link": "https://github.com"},
 ]
 
-st.write(skills)
-st.image(profile, width=500)
-st.title("Profile")
+name = "Tiger"
 
-st.subheader("Basic Info")
-col1, col2 = st.columns(2)
+
+
+name = "Moses the demon slayer"
+profile = "https://avatars.githubusercontent.com/u/144410213?v=4"
+description = "I am studying Gen AI fullstack developer"
+skills = ["Water Breathing ","sun breathing","yorichi grand son"]
+contact = [
+    {"label": "Gmail", "link": "tanjiroMoses@gmail.com"},
+    {"label": "LinkedIn", "link": "https://linkedin.com"},
+    {"label": "Github", "link": "https://github.com"},
+]
+
+
+name = "Saran"
+profile = "https://avatars.githubusercontent.com/u/144775786?v=4"
+
+
+
+
+
+
+st.title("Profile")
 
 with col1:
     st.write("Name:", name)
