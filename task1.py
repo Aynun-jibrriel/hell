@@ -5,7 +5,7 @@ description = "I am studying Gen AI fullstack developer"
 skills = [""]
 contact = [
     {"label": "Gmail", "link": "sivajanani07@gmail.com"},
-    {"label": "LinkedIn", "link": "https://linkedin.com"},
+    {"label": "LinkedIn", "no link": "https://linkedin.com"},
     {"label": "Github", "link": "https://github.com"},
 ]
 
