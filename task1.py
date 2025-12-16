@@ -2,11 +2,11 @@ import streamlit as st
 
 
 name = "moses the demon slayer"
-profile = "https://avatars.githubusercontent.com/u/207688352?v=4"
+profile = "https://avatars.githubusercontent.com/u/144410213?v=4"
 description = "I am studying Gen AI fullstack developer"
 skills = ["HTML", "CSS", "JS", "TS"]
 contact = [
-    {"label": "Gmail", "link": "sivajanani07@gmail.com"},
+    {"label": "Gmail", "link": "tanjiroMoses@gmail.com"},
     {"label": "LinkedIn", "link": "https://linkedin.com"},
     {"label": "Github", "link": "https://github.com"},
 ]
