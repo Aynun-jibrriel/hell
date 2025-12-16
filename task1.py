@@ -1,10 +1,10 @@
 import streamlit as st
 
 
-name = "raja raja cholan"
-profile = "https://avatars.githubusercontent.com/u/207688352?v=4"
-description = "the kong"
-skills = [" unlimited"]
+name = "maha"
+
+description = "I am studying Gen AI fullstack developer"
+skills = [""]
 contact = [
     {"label": "Gmail", "link": "sivjanani07@gmail.com"},
     {"label": "LinkedIn", "noo link": "https://linkedin.com"},
