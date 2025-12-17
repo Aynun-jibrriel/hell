@@ -1,39 +1,46 @@
 import streamlit as st
 
 
-name = "moses the demon slayer"
+name = "raja raja cholan"
+profile = "https://avatars.githubusercontent.com/u/207688352?v=4"
+description = "the kong"
+skills = [" unlimited"]
+contact = [
+    {"label": "Gmail", "link": "sivjanani07@gmail.com"},
+    {"label": "LinkedIn", "noo link": "https://linkedin.com"},
+    {"label": "Github", "link": "https://github.com"},
+]
+
+name = "Tiger"
+
+
+
+name = "Moses the demon slayer"
 profile = "https://avatars.githubusercontent.com/u/144410213?v=4"
 description = "I am studying Gen AI fullstack developer"
-skills = ["HTML", "CSS", "JS", "TS"]
+skills = ["Water Breathing ","sun breathing","yorichi grand son"]
 contact = [
     {"label": "Gmail", "link": "tanjiroMoses@gmail.com"},
     {"label": "LinkedIn", "link": "https://linkedin.com"},
     {"label": "Github", "link": "https://github.com"},
 ]
 
-description = "I am studying Gen AI fullstack developer"
-education = "BSc Computer Science"
 
-st.title("information")
+name = "Saran"
+profile = "https://avatars.githubusercontent.com/u/144775786?v=4"
 
-st.subheader("Basic Info")
-col1, col2 ,col3 = st.columns(3)
+
+
+
+
+
+st.title("Profile")
 
 with col1:
     st.write("Name:", name)
     st.write("Description:", description)
-    st.write("Education:", education)
 with col2:
     st.image(profile, width=150)
+    st.video("https://youtu.be/e0Eo0D038rQ?si=V-FBZEU7F2D1JwNZ")
 
-with col3:
-    st.title("about")
-    
-st.subheader("Skills")
 
-for skill in skills:
-    st.write(f"- {skill}")
-
-st.subheader("Contact")
-for c in contact:
-    st.markdown(f"- **{c['label']}**: [{c['link']}]({c['link']})")
